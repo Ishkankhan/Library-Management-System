@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "year": 1960,
+    "isbn": "9780061120084",
+    "genre": "Fiction",
+    "available": true,
+    "description": "A novel about racial injustice in the American South."
+  },
+  {
+    "id": 2,
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "isbn": "9780451524935",
+    "genre": "Dystopian",
+    "available": true,
+    "description": "A dystopian novel about totalitarian government surveillance."
+  },
+  {
+    "id": 3,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "year": 1925,
+    "isbn": "9780743273565",
+    "genre": "Classic",
+    "available": false,
+    "description": "A story of wealth, love, and the American Dream in the 1920s."
+  },
+  {
+    "id": 4,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "year": 1813,
+    "isbn": "9780141439518",
+    "genre": "Romance",
+    "available": true,
+    "description": "A classic novel about manners, marriage, and social class."
+  },
+  {
+    "id": 5,
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "year": 1937,
+    "isbn": "9780547928227",
+    "genre": "Fantasy",
+    "available": true,
+    "description": "A fantasy adventure about Bilbo Baggins and his journey through Middle-earth."
+  },
+  {
+    "id": 6,
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "year": 1951,
+    "isbn": "9780316769488",
+    "genre": "Contemporary",
+    "available": false,
+    "description": "A novel about teenage angst and alienation."
+  },
+  {
+    "id": 7,
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "year": 1851,
+    "isbn": "9780142437247",
+    "genre": "Adventure",
+    "available": true,
+    "description": "The epic tale of Captain Ahab's obsessive hunt for a giant whale."
+  },
+  {
+    "id": 8,
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "year": 1847,
+    "isbn": "9780141441146",
+    "genre": "Gothic",
+    "available": true,
+    "description": "A novel about love, morality, and independence."
+  },
+  {
+    "id": 9,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "year": 1988,
+    "isbn": "9780061122415",
+    "genre": "Philosophical",
+    "available": true,
+    "description": "A mystical journey about following your dreams."
+  },
+  {
+    "id": 10,
+    "title": "The Hunger Games",
+    "author": "Suzanne Collins",
+    "year": 2008,
+    "isbn": "9780439023481",
+    "genre": "Young Adult",
+    "available": false,
+    "description": "A dystopian novel about survival and rebellion."
+  }
+]
