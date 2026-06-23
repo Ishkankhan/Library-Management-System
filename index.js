@@ -1,8 +1,15 @@
 const express=require("express");
+// const {users}=require("./data/users.json");
 
+//importing the routes
+const userRouter=require("./routes/users");
+const bookRouter=require("./routes/books");
 const app=express();
 
+
+
 const PORT=8081;
+
 
 app.use(express.json());
 
@@ -12,13 +19,12 @@ app.get("/",(req,res)=>{
     })
 })
 
-// app.all('*',(req,res)=>{
-//     res.status(500).json({
-//         message:"Not Built Yet"
-//     })
-// })
+app.use("/users",userRouter);
+app.use("/books",bookRouter);
+
 
 app.listen(PORT,()=>{
     console.log(`Server is up and running on http://localhost:${PORT}`);
     
 })
+ 
